@@ -1,0 +1,7 @@
+{
+  "preset": "medio",
+  "max_especialistas": 24,
+  "agentes_fixos": [],
+  "porta_api": ":8080",
+  "modo_eco_ram": true
+}

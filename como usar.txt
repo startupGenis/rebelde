@@ -1,0 +1,9 @@
+baixe um mini modelo .GGUF Q4 e coloque na pasta "4ias" com o nome (nucleo_base.gguf) +- 388mb (em português e inglês) este arquivo pode ser tanto melhorado como reduzido, ele é o cérebro que organiza as respostas dos cartuchos, pode usar sem ele versão cli-leve, ideal com ele e de acordo com a capacidade de sua ram, ele carrega na ram.
+
+baixe   (nucleo_base.gguf) para a pasta "4ias"
+
+https://drive.google.com/file/d/1nTjYHpTlqqeFwAUmnvbtaTbVKMlGb-Xi/view?usp=sharing
+
+carregue o motor (ligar_rebelde_motorV30.exe) que irá interpretar o banco e disponibilizar um ip na rede local para o chat
+em seguida abre o chat para conversar (rebelde_chat.exe)
+quando terminar a conversa, limpe da ram e desconecte a api nos botoes do proprio chat
